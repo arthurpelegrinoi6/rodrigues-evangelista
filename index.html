@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Advogado em BH e Contagem | Rodrigues Evangelista Advogados</title>
-<meta name="claude:search" content="Primeira versão do site de um escritório de advocacia de Belo Horizonte, em marinho e branco. Abre com um vídeo aéreo da cidade, mostra as áreas de atuação em fotos verticais em preto e branco e termina num agendamento de conversa por vídeo, presencial ou WhatsApp. Site institucional de advocacia, estilo de grande escritório.">
-<meta name="description" content="Escritório de advocacia em Belo Horizonte e Contagem. Converse com o advogado por videochamada, presencial ou WhatsApp. Agende sua conversa.">
+<title>Advocacia Full Service em Belo Horizonte | Rodrigues Evangelista Advogados</title>
+<meta name="claude:search" content="Site de um escritório de advocacia full service com sede em Belo Horizonte, em marinho e branco. Abre com um vídeo aéreo da cidade, mostra as nove áreas principais, o sócio fundador e a sede, e termina num agendamento de conversa por vídeo, presencial ou WhatsApp. Atende clientes de todos os estados.">
+<meta name="description" content="Escritório de advocacia full service com sede em Belo Horizonte. Atendemos clientes de todos os estados do Brasil. Agende sua conversa.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,300..500&display=swap" rel="stylesheet">
 <style>
@@ -94,7 +94,7 @@ button{font:inherit;color:inherit}
 .manifesto{margin:0;font-size:clamp(44px,5vw,78px);line-height:.98;font-weight:700;font-stretch:82%;letter-spacing:-.03em;max-width:none}
 .manifesto .l{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
 .manifesto .l>span{display:block}
-.manifesto .apoio{font-weight:300}
+.manifesto b{white-space:nowrap}
 .hero .lead{color:#E4E7EE;max-width:46ch;margin-top:28px}
 .hero .botoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
 .hero .base{position:absolute;left:0;right:0;bottom:36px;z-index:2}
@@ -136,24 +136,18 @@ button{font:inherit;color:inherit}
 .jogo p{margin:12px 0 0;color:var(--grafite)}
 
 /* áreas */
-.areas-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
-.trilha{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:56px;padding-bottom:4px}
-.trilha::-webkit-scrollbar{display:none}
-.area{flex:0 0 calc((100% - 72px)/4);scroll-snap-align:start;display:block}
-.area .foto{position:relative;aspect-ratio:300/486;overflow:hidden;background:var(--nevoa)}
-.area .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .7s var(--saida),transform 1.1s var(--saida)}
-.area:hover .foto img,.area:focus-visible .foto img{transform:scale(1.07)}
-.area .ver{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;background:var(--m950);color:#fff;font-size:12px;font-weight:600;font-stretch:112%;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center;transform:translateY(101%);transition:transform .55s var(--saida)}
-.area:hover .ver,.area:focus-visible .ver{transform:none}
-.area .t3{margin-top:22px;color:var(--m)}
-.area p{margin:8px 0 0;font-size:15px;line-height:1.55;color:var(--grafite)}
-.area .linha{height:1px;background:var(--m);width:0;margin-top:14px;transition:width .6s var(--saida)}
-.area:hover .linha{width:100%}
-.carro-base{display:flex;align-items:center;gap:24px;margin-top:40px}
-.carro-base .barra{flex:1;height:1px;background:var(--linha);position:relative}
-.carro-base .barra i{position:absolute;left:0;top:-1px;height:3px;background:var(--m);transition:left .75s var(--saida),width .75s var(--saida)}
-.carro-base .setas{display:flex;gap:8px}
-.carro-base .cont{font-size:13px;font-weight:500;letter-spacing:.08em;white-space:nowrap}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:56px;border-top:1px solid var(--linha);border-left:1px solid var(--linha);background:#fff}
+.area{position:relative;display:flex;flex-direction:column;min-height:236px;padding:32px 32px 28px;border-right:1px solid var(--linha);border-bottom:1px solid var(--linha);transition:background-color .35s var(--saida),color .35s var(--saida)}
+.area .n{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--suave);transition:color .35s var(--saida)}
+.area .t3{margin-top:18px;color:var(--m);transition:color .35s var(--saida)}
+.area p{margin:10px 0 0;font-size:15px;line-height:1.55;color:var(--grafite);transition:color .35s var(--saida)}
+.area .ir{margin-top:auto;padding-top:22px;color:var(--m);transition:color .35s var(--saida)}
+.area .ir svg{width:22px;height:22px;transition:transform .45s var(--saida)}
+.area:hover,.area:focus-visible{background:var(--m950)}
+.area:hover .n,.area:focus-visible .n,.area:hover p,.area:focus-visible p{color:var(--claro-suave)}
+.area:hover .t3,.area:focus-visible .t3,.area:hover .ir,.area:focus-visible .ir{color:#fff}
+.area:hover .ir svg,.area:focus-visible .ir svg{transform:translateX(6px)}
+.area:focus-visible{outline-offset:-4px}
 
 /* letreiro */
 .letreiro{overflow:hidden;padding:30px 0;border-block:1px solid var(--linha-e);background:var(--m950)}
@@ -173,6 +167,24 @@ button{font:inherit;color:inherit}
 .pontos .n{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--claro-suave);padding-top:3px}
 .pontos b{display:block;font-size:18px;font-weight:600;color:#fff}
 .pontos span{display:block;margin-top:4px;color:#DDE1EA;font-size:15px}
+
+/* sócio fundador */
+.socio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,6vw,96px);align-items:center}
+.socio .retrato{width:100%;max-width:460px;aspect-ratio:2/3;overflow:hidden;background:var(--nevoa)}
+.socio .retrato img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.fichas{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--linha)}
+.fichas li{padding:20px 0;border-bottom:1px solid var(--linha)}
+.fichas .k{display:block;font-size:12px;line-height:18px;font-weight:500;font-stretch:118%;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+.fichas .v{display:block;margin-top:6px;font-size:19px;line-height:1.4;font-weight:500;color:var(--m)}
+
+/* sede */
+.sede{display:grid;grid-template-columns:minmax(0,383px) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.sede .foto{width:100%;max-width:383px;aspect-ratio:2/3;overflow:hidden;background:var(--nevoa)}
+.sede .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.sede address{font-style:normal;margin-top:28px;font-size:clamp(20px,1.8vw,24px);line-height:1.45;font-weight:300;color:var(--grafite)}
+.sede address b{font-weight:600;color:var(--m)}
+.sede .nota{margin:18px 0 0;max-width:52ch;color:var(--grafite)}
+.sede .btn{margin-top:32px}
 
 /* plano */
 .passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:64px;counter-reset:p}
@@ -233,7 +245,7 @@ button{font:inherit;color:inherit}
 .rodape .credito{margin-top:28px;text-align:center;font-size:12px;color:#8A90A3}
 .previa{font-size:12px;color:var(--suave);margin-top:16px}
 
-@media (max-width:1000px){.area{flex-basis:calc((100% - 24px)/2)}.cab .tel{display:none}}
+@media (max-width:1000px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}.area:last-child{grid-column:1/-1}.cab .tel{display:none}}
 @media (max-width:720px){
  :root{--gut:20px}
  .cab{height:76px}.cab .logo img{height:34px}.cab .btn{display:none}
@@ -242,9 +254,9 @@ button{font:inherit;color:inherit}
  .manifesto{font-size:clamp(42px,12vw,54px);line-height:.98}
  .hero .botoes .btn{width:100%}.hero .lugar,.hero .rolar{display:none}
  .jogo,.passos,.campos,.rodape .cols{grid-template-columns:1fr}
+ .grade{grid-template-columns:1fr;margin-top:40px}.area{min-height:0;padding:26px 22px 22px}.area:last-child{grid-column:auto}
+ .socio,.sede{grid-template-columns:1fr}.socio .retrato{max-width:100%}.sede .foto{max-width:320px}
  .jogo article{border-right:0;margin-right:0;padding:28px 0;border-bottom:1px solid var(--linha)}
- .area{flex-basis:78%}
- .carro-base{flex-wrap:wrap;gap:16px}.carro-base .barra{flex-basis:calc(100% - 200px)}
  .guia,.explica{grid-template-columns:1fr}
  .modos{grid-template-columns:1fr}.modo{border-right:0;border-bottom:1px solid var(--linha-e)}.modo:last-child{border-bottom:0}
  .btn{white-space:normal}.envio .btn,.faixa .btn{width:100%}
@@ -286,7 +298,7 @@ button{font:inherit;color:inherit}
 <nav class="menu" id="menu" aria-label="Principal">
  <div class="wrap">
   <div class="cols">
-   <div><a class="item" href="#escritorio" style="--i:1">O escritório</a><ul class="sub" style="--i:2"><li><a href="#escritorio">Quem somos</a></li><li><a href="#como">Como trabalhamos</a></li><li><a href="#contato">Onde estamos</a></li></ul></div>
+   <div><a class="item" href="#escritorio" style="--i:1">O escritório</a><ul class="sub" style="--i:2"><li><a href="#escritorio">Quem somos</a></li><li><a href="#socio">Sócio fundador</a></li><li><a href="#como">Como trabalhamos</a></li><li><a href="#sede">Onde estamos</a></li></ul></div>
    <div><a class="item" href="#areas" style="--i:3">Áreas de atuação</a><a class="item" href="#como" style="--i:4">Como funciona</a></div>
    <div><a class="item" href="#agendar" style="--i:5">Agende uma conversa</a><a class="item" href="#sobre" style="--i:6">Advocacia em BH</a></div>
    <div><a class="item" href="#contato" style="--i:7">Contato</a></div>
@@ -301,8 +313,8 @@ button{font:inherit;color:inherit}
  <video id="video" autoplay muted loop playsinline preload="auto" poster="img/bh-poster.jpg" aria-hidden="true"><source src="video/bh-hero.mp4" type="video/mp4"></video>
  <div class="wrap">
   <img class="selo-g surge" style="--i:0" src="img/re-monograma-branco.png" alt="">
-  <h1 class="manifesto"><span class="l"><span style="--i:1">Seu advogado em BH,</span></span><span class="l"><span style="--i:2">a <b>uma conversa</b> de distância.</span></span><span class="l apoio"><span style="--i:3">Você escolhe como.</span></span></h1>
-  <p class="lead surge" style="--i:4">Empresas e pessoas de Belo Horizonte e Contagem conversam direto com o advogado. Videochamada, presencial ou WhatsApp.</p>
+  <h1 class="manifesto"><span class="l"><span style="--i:1">Advocacia <b>full service</b></span></span><span class="l"><span style="--i:2">de Belo Horizonte para o Brasil.</span></span></h1>
+  <p class="lead surge" style="--i:4">Atendemos clientes de todos os estados, por videochamada, WhatsApp ou presencialmente.</p>
   <div class="botoes surge" style="--i:5"><a class="btn branco" href="#agendar">Agendar conversa <svg><use href="#i-dir"/></svg></a><a class="btn contorno" href="#areas">Ver áreas de atuação</a></div>
  </div>
  <div class="base"><div class="wrap"><div class="redes"><span>Siga-nos</span><a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a></div><div class="lugar" aria-hidden="true"><span>Belo Horizonte · MG</span><span class="trilho"><i id="trilhoVideo"></i></span></div></div></div>
@@ -319,13 +331,12 @@ button{font:inherit;color:inherit}
 
 <section class="secao nevoa" id="areas" aria-labelledby="t-areas">
  <div class="wrap">
-  <div class="areas-topo"><div><p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Áreas de atuação</p><h2 class="t1 revela" id="t-areas">Atuamos em <b>cinco áreas</b>, para cada caso cair em quem conhece o assunto</h2><p class="lead revela">Veja a que mais se parece com a sua situação.</p><p class="previa">Áreas provisórias nesta prévia, a confirmar com o escritório.</p></div></div>
-  <div class="trilha" id="trilha" tabindex="0" aria-label="Áreas de atuação"><a class="area" href="#agendar"><div class="foto cortina" style="--i:0"><img src="img/bh-1.jpg" alt="Prédios do Centro de Belo Horizonte vistos do alto" loading="lazy"><span class="ver">Falar sobre a empresa <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Direito Empresarial</h3><p>Quando um sócio entra ou sai, ou a empresa vai abrir, as regras ficam escritas antes de virarem discussão.</p><div class="linha"></div></a><a class="area" href="#agendar"><div class="foto cortina" style="--i:1"><img src="img/bh-3.jpg" alt="Prédios residenciais de Belo Horizonte vistos do alto" loading="lazy"><span class="ver">Falar sobre contratos <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Contratos</h3><p>Antes de assinar com fornecedor, cliente ou locador, um advogado lê cada cláusula e diz o que você está aceitando.</p><div class="linha"></div></a><a class="area" href="#agendar"><div class="foto cortina" style="--i:2"><img src="img/bh-5.jpg" alt="Belo Horizonte ao entardecer, com a Serra do Curral ao fundo" loading="lazy"><span class="ver">Falar sobre trabalho <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Trabalhista</h3><p>Para a empresa que vai contratar ou desligar alguém, e para o trabalhador que não recebeu o que lhe é devido.</p><div class="linha"></div></a><a class="area" href="#agendar"><div class="foto cortina" style="--i:3"><img src="img/bh-2.jpg" alt="Praça da Liberdade iluminada à noite, vista do alto" loading="lazy"><span class="ver">Falar sobre impostos <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Tributário</h3><p>Imposto que parece alto demais, carta do fisco na caixa de correio, dúvida sobre o que a empresa realmente deve pagar.</p><div class="linha"></div></a><a class="area" href="#agendar"><div class="foto cortina" style="--i:4"><img src="img/bh-6.jpg" alt="Bairro residencial de Belo Horizonte visto do alto" loading="lazy"><span class="ver">Falar sobre família <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Família e Sucessões</h3><p>Divórcio, pensão, guarda dos filhos, inventário depois de uma perda e testamento para evitar briga depois.</p><div class="linha"></div></a></div>
-  <div class="carro-base"><span class="cont num" id="cont">01 / 05</span><span class="barra"><i id="barra"></i></span><span class="setas"><button class="seta" id="ant" aria-label="Área anterior"><svg><use href="#i-esq"/></svg></button><button class="seta" id="prox" aria-label="Próxima área"><svg><use href="#i-dir"/></svg></button></span></div>
+  <div class="areas-topo"><div><p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Áreas de atuação</p><h2 class="t1 revela" id="t-areas">Advocacia <b>full service</b> em um só escritório</h2><p class="lead revela">Cobrimos as demandas jurídicas de empresas e pessoas, em todo o Brasil. Estas são as nove áreas principais.</p></div></div>
+  <div class="grade revela" aria-label="Áreas de atuação"><a class="area" href="#agendar"><span class="n num">01</span><h3 class="t3">Empresarial</h3><p>Constituição de empresas, contratos sociais, acordos entre sócios e reorganizações societárias.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a><a class="area" href="#agendar"><span class="n num">02</span><h3 class="t3">Contratos</h3><p>Elaboração, revisão e negociação de contratos civis e empresariais.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a><a class="area" href="#agendar"><span class="n num">03</span><h3 class="t3">LGPD</h3><p>Adequação à Lei Geral de Proteção de Dados, políticas de privacidade e resposta a incidentes.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a><a class="area" href="#agendar"><span class="n num">04</span><h3 class="t3">Civil</h3><p>Obrigações, responsabilidade civil, indenizações e cobranças.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a><a class="area" href="#agendar"><span class="n num">05</span><h3 class="t3">Trabalhista</h3><p>Consultivo e contencioso, para empregadores e para empregados.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a><a class="area" href="#agendar"><span class="n num">06</span><h3 class="t3">Imobiliário</h3><p>Compra e venda, locação, incorporação e regularização de imóveis.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a><a class="area" href="#agendar"><span class="n num">07</span><h3 class="t3">Família e Sucessões</h3><p>Divórcio, guarda, pensão, inventário, testamento e planejamento sucessório.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a><a class="area" href="#agendar"><span class="n num">08</span><h3 class="t3">Direito do Transporte</h3><p>Contratos de transporte, responsabilidade do transportador, avarias e extravio de carga.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a><a class="area" href="#agendar"><span class="n num">09</span><h3 class="t3">Consumidor</h3><p>Vícios de produto e serviço, cobranças indevidas, negativação e cancelamentos.</p><span class="ir"><svg aria-hidden="true"><use href="#i-dir"/></svg></span></a></div>
  </div>
 </section>
 
-<div class="letreiro" aria-hidden="true"><div class="fita"><span>Rodrigues Evangelista</span><span>Advogados</span><span>Belo Horizonte</span><span>Contagem</span><span>Rodrigues Evangelista</span><span>Advogados</span><span>Belo Horizonte</span><span>Contagem</span></div></div>
+<div class="letreiro" aria-hidden="true"><div class="fita"><span>Rodrigues Evangelista</span><span>Advogados</span><span>Belo Horizonte</span><span>Todo o Brasil</span><span>Rodrigues Evangelista</span><span>Advogados</span><span>Belo Horizonte</span><span>Todo o Brasil</span></div></div>
 
 <section class="secao escuro" id="escritorio" aria-labelledby="t-guia">
  <div class="wrap guia">
@@ -333,13 +344,24 @@ button{font:inherit;color:inherit}
   <div>
    <p class="rotulo revela"><span class="selo"><img src="img/re-monograma-branco.png" alt=""></span>O escritório</p>
    <h2 class="t1 revela" id="t-guia">Quem <b>atende você</b> é o advogado</h2>
-   <p class="lead revela">Procurar um advogado costuma vir com pressa, dúvida ou receio. Por isso a primeira conversa serve para você contar o caso e ouvir, em palavras comuns, o que dá para fazer. O Rodrigues Evangelista Advogados atende empresas e pessoas em Belo Horizonte e Contagem, e quem conversa com você é o advogado do seu caso.</p>
-   <ul class="pontos"><li class="revela" style="--i:0"><span class="n num">01</span><div><b>OAB/MG 221.066</b><span>Álvaro Rodrigues Evangelista, sócio fundador.</span></div></li><li class="revela" style="--i:1"><span class="n num">02</span><div><b>Atendimento direto</b><span>Você fala com o advogado, sem passar por intermediários.</span></div></li><li class="revela" style="--i:2"><span class="n num">03</span><div><b>Três formatos de conversa</b><span>Videochamada, presencial ou WhatsApp, em Belo Horizonte e Contagem.</span></div></li></ul>
+   <p class="lead revela">Procurar um advogado costuma vir com pressa, dúvida ou receio. Na primeira conversa você conta o caso e ouve, em palavras comuns, o que dá para fazer. O Rodrigues Evangelista Advogados é um escritório full service com sede em Belo Horizonte e atende clientes de todos os estados do Brasil. Quem conversa com você é o advogado do seu caso.</p>
+   <ul class="pontos"><li class="revela" style="--i:0"><span class="n num">01</span><div><b>Atendimento direto</b><span>Você fala diretamente com o advogado do seu caso.</span></div></li><li class="revela" style="--i:1"><span class="n num">02</span><div><b>Clientes de todos os estados</b><span>Empresas e pessoas de qualquer lugar do Brasil, com sede em Belo Horizonte.</span></div></li><li class="revela" style="--i:2"><span class="n num">03</span><div><b>Três formatos de conversa</b><span>Videochamada, WhatsApp ou presencial na sede, na Savassi.</span></div></li></ul>
   </div>
  </div>
 </section>
 
-<section class="secao" id="como" aria-labelledby="t-plano">
+<section class="secao" id="socio" aria-labelledby="t-socio">
+ <div class="wrap socio">
+  <div class="retrato revela"><img src="img/alvaro-pb.jpg" width="1100" height="1650" alt="Retrato em preto e branco de Álvaro Rodrigues Evangelista" loading="lazy"></div>
+  <div>
+   <p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Sócio fundador</p>
+   <h2 class="t1 revela" id="t-socio">Álvaro Rodrigues <b>Evangelista</b></h2>
+   <ul class="fichas"><li class="revela" style="--i:0"><span class="k">Graduação</span><span class="v">Direito pela PUC Minas (Coração Eucarístico)</span></li><li class="revela" style="--i:1"><span class="k">Pós-graduação</span><span class="v">Pós-graduando em Direito Imobiliário pela PUC Minas</span></li><li class="revela" style="--i:2"><span class="k">Inscrição</span><span class="v num">OAB/MG 221.066</span></li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="secao nevoa" id="como" aria-labelledby="t-plano">
  <div class="wrap">
   <p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Como funciona</p>
   <h2 class="t1 revela" id="t-plano">Três passos até <b>falar com o advogado</b></h2>
@@ -354,8 +376,8 @@ button{font:inherit;color:inherit}
   <form id="form" novalidate>
    <fieldset style="border:0;margin:0;padding:0"><legend class="leg" style="padding:0;margin-bottom:14px;color:#C9CEDA">Formato da conversa</legend>
    <div class="modos">
-    <label class="modo"><input type="radio" name="formato" value="video" checked><span class="marca"></span><svg class="ic"><use href="#i-video"/></svg><b>Videochamada</b><span class="d">De onde você estiver, no horário combinado. Basta um celular ou computador com internet.</span></label>
-    <label class="modo"><input type="radio" name="formato" value="presencial"><span class="marca"></span><svg class="ic"><use href="#i-local"/></svg><b>Presencial</b><span class="d">No escritório, em Contagem, para quem prefere olhar nos olhos e levar os documentos na mão.</span></label>
+    <label class="modo"><input type="radio" name="formato" value="video" checked><span class="marca"></span><svg class="ic"><use href="#i-video"/></svg><b>Videochamada</b><span class="d">De qualquer estado, no horário combinado. Basta um celular ou computador com internet.</span></label>
+    <label class="modo"><input type="radio" name="formato" value="presencial"><span class="marca"></span><svg class="ic"><use href="#i-local"/></svg><b>Presencial</b><span class="d">Na sede, em Belo Horizonte, para quem prefere olhar nos olhos e levar os documentos na mão.</span></label>
     <label class="modo"><input type="radio" name="formato" value="whatsapp"><span class="marca"></span><svg class="ic"><use href="#i-zap"/></svg><b>WhatsApp</b><span class="d">Combine o horário por mensagem, ou comece contando o caso por escrito.</span></label>
    </div></fieldset>
    <div class="campos">
@@ -369,10 +391,23 @@ button{font:inherit;color:inherit}
  </div>
 </section>
 
+<section class="secao nevoa" id="sede" aria-labelledby="t-sede">
+ <div class="wrap sede">
+  <div class="foto revela"><img src="img/sede-savassi.jpg" width="383" height="575" alt="Fachada do edifício da sede, na Savassi, em Belo Horizonte" loading="lazy"></div>
+  <div>
+   <p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Sede</p>
+   <h2 class="t1 revela" id="t-sede">Na <b>Savassi</b>, em Belo Horizonte</h2>
+   <address class="revela"><b>Rua Rio Grande do Norte, 1435</b><br>Savassi, Belo Horizonte/MG<br>CEP 30130-138</address>
+   <p class="nota revela">O atendimento presencial acontece na sede, mediante agendamento. Clientes de outros estados são atendidos por videochamada ou WhatsApp.</p>
+   <a class="btn marinho revela" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Rio+Grande+do+Norte,+1435,+Savassi,+Belo+Horizonte,+MG,+30130-138" target="_blank" rel="noopener">Como chegar <svg><use href="#i-dir"/></svg></a>
+  </div>
+ </div>
+</section>
+
 <section class="secao" id="sobre" aria-labelledby="t-sobre">
  <div class="wrap explica">
-  <div><p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Sobre o atendimento</p><h2 class="t1 revela" id="t-sobre">Advocacia em Belo Horizonte e Contagem, <b>com conversa direta</b></h2></div>
-  <div class="revela"><p>Rodrigues Evangelista Advogados é um escritório de advocacia em Belo Horizonte e Contagem, em Minas Gerais, que atende empresas e pessoas em cinco áreas: direito empresarial, contratos, trabalhista, tributário e família e sucessões. O fundador, Álvaro Rodrigues Evangelista, OAB/MG 221.066, atende diretamente.</p><p>Quem procura um advogado costuma estar com pressa, com receio ou com um papel na mão sem saber o que fazer, e a primeira conversa existe para isso: você conta o caso, o advogado explica o que está em jogo e quais caminhos existem. Para marcar, você escolhe o formato que cabe na sua rotina, seja videochamada, presencial na sede em Contagem ou WhatsApp.</p><p>Se você procura advogado em BH para abrir ou proteger uma empresa, revisar um contrato, resolver um problema trabalhista, entender um imposto ou organizar uma separação ou herança, o primeiro passo é agendar uma conversa.</p><p><a class="btn contorno" href="#agendar" style="margin-top:12px">Agendar conversa <svg><use href="#i-dir"/></svg></a></p></div>
+  <div><p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Sobre o atendimento</p><h2 class="t1 revela" id="t-sobre">Advocacia em Belo Horizonte, <b>para clientes de todo o Brasil</b></h2></div>
+  <div class="revela"><p>Rodrigues Evangelista Advogados é um escritório de advocacia full service com sede em Belo Horizonte, em Minas Gerais. Atende empresas e pessoas de todos os estados do Brasil nas áreas empresarial, contratos, LGPD, civil, trabalhista, imobiliário, família e sucessões, direito do transporte e consumidor. O fundador, Álvaro Rodrigues Evangelista, OAB/MG 221.066, atende diretamente.</p><p>Quem procura um advogado costuma estar com pressa, com receio ou com um papel na mão sem saber o que fazer. Na primeira conversa você apresenta o caso, e o advogado explica o que está em jogo e quais caminhos existem. O atendimento acontece por videochamada, por WhatsApp ou presencialmente na sede, na Rua Rio Grande do Norte, 1435, Savassi.</p><p>Para abrir ou proteger uma empresa, revisar um contrato, adequar a empresa à LGPD, resolver uma questão trabalhista ou imobiliária, ou organizar uma separação ou herança, o primeiro passo é agendar uma conversa.</p><p><a class="btn contorno" href="#agendar" style="margin-top:12px">Agendar conversa <svg><use href="#i-dir"/></svg></a></p></div>
  </div>
 </section>
 
@@ -383,8 +418,8 @@ button{font:inherit;color:inherit}
 
 <footer class="rodape escuro" id="contato">
  <div class="wrap">
-  <div class="cols"><div><h3>Áreas</h3><ul><li><a href="#areas">Direito Empresarial</a></li><li><a href="#areas">Contratos</a></li><li><a href="#areas">Trabalhista</a></li><li><a href="#areas">Tributário</a></li><li><a href="#areas">Família e Sucessões</a></li></ul></div><div><h3>Escritório</h3><ul><li><a href="#escritorio">O escritório</a></li><li><a href="#como">Como funciona</a></li><li><a href="#agendar">Agendar conversa</a></li><li><a href="#sobre">Advocacia em BH</a></li></ul></div><div><h3>Contato</h3><ul><li><a class="num" href="https://wa.me/5531997761739">WhatsApp (31) 99776-1739</a></li><li>alvaroevangelista.adv@gmail.com</li></ul></div><div><h3>Endereço</h3><ul><li>Rua João Gomes Cardoso, 548<br>Eldorado, Contagem/MG<br>CEP 32315-030</li></ul></div></div>
-  <div class="marca"><img src="img/logo-vertical-branca.png" alt="Rodrigues Evangelista Advogados"><p>Advocacia para empresas e pessoas em Belo Horizonte e Contagem.</p></div>
+  <div class="cols"><div><h3>Áreas</h3><ul><li><a href="#areas">Empresarial</a></li><li><a href="#areas">Contratos</a></li><li><a href="#areas">LGPD</a></li><li><a href="#areas">Civil</a></li><li><a href="#areas">Trabalhista</a></li><li><a href="#areas">Imobiliário</a></li><li><a href="#areas">Família e Sucessões</a></li><li><a href="#areas">Direito do Transporte</a></li><li><a href="#areas">Consumidor</a></li></ul></div><div><h3>Escritório</h3><ul><li><a href="#escritorio">O escritório</a></li><li><a href="#socio">Sócio fundador</a></li><li><a href="#como">Como funciona</a></li><li><a href="#agendar">Agendar conversa</a></li><li><a href="#sobre">Advocacia em BH</a></li></ul></div><div><h3>Contato</h3><ul><li><a class="num" href="https://wa.me/5531997761739">WhatsApp (31) 99776-1739</a></li><li>alvaroevangelista.adv@gmail.com</li></ul></div><div><h3>Endereço</h3><ul><li>Rua Rio Grande do Norte, 1435<br>Savassi, Belo Horizonte/MG<br>CEP 30130-138</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=Rua+Rio+Grande+do+Norte,+1435,+Savassi,+Belo+Horizonte,+MG,+30130-138" target="_blank" rel="noopener">Como chegar</a></li></ul></div></div>
+  <div class="marca"><img src="img/logo-vertical-branca.png" alt="Rodrigues Evangelista Advogados"><p>Advocacia full service com sede em Belo Horizonte, para clientes de todo o Brasil.</p></div>
   <div class="legal"><span>© 2026 Rodrigues Evangelista Advogados · Álvaro Rodrigues Evangelista, OAB/MG 221.066 · Conteúdo informativo, sem promessa de resultado.</span><div class="redes"><a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a><a href="https://wa.me/5531997761739" aria-label="WhatsApp"><svg><use href="#i-zap"/></svg></a></div></div>
   <p class="credito">Vídeo e fotos de Belo Horizonte: Malcoln Oliveira e outros autores, via Pexels (licença livre).</p>
  </div>
@@ -414,15 +449,6 @@ addEventListener('scroll', rolou, { passive: true }); rolou();
 
 const obs = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('ok'); obs.unobserve(en.target); } }), { rootMargin: '0px 0px -10% 0px' });
 document.querySelectorAll('.revela,.cortina').forEach(el => obs.observe(el));
-
-const trilha = document.getElementById('trilha'), itens = [...trilha.children], cont = document.getElementById('cont'), barra = document.getElementById('barra'), ant = document.getElementById('ant'), prox = document.getElementById('prox');
-const pos = () => { const w = itens[0].getBoundingClientRect().width + 24; return Math.round(trilha.scrollLeft / w); };
-const visiveis = () => Math.max(1, Math.round(trilha.clientWidth / (itens[0].getBoundingClientRect().width + 24)));
-const atualiza = () => { const i = pos(), v = visiveis(), n = itens.length, fim = Math.max(1, n - v); cont.textContent = String(Math.min(i + 1, n)).padStart(2,'0') + ' / ' + String(n).padStart(2,'0'); barra.style.width = (v / n * 100) + '%'; barra.style.left = (Math.min(i, fim) / n * 100) + '%'; ant.disabled = trilha.scrollLeft < 4; prox.disabled = trilha.scrollLeft + trilha.clientWidth >= trilha.scrollWidth - 4; };
-const vai = d => { const i = Math.max(0, Math.min(itens.length - 1, pos() + d)); trilha.scrollTo({ left: itens[i].offsetLeft - itens[0].offsetLeft, behavior: reduz ? 'auto' : 'smooth' }); };
-ant.addEventListener('click', () => vai(-1)); prox.addEventListener('click', () => vai(1));
-trilha.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); vai(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); vai(-1); } });
-trilha.addEventListener('scroll', atualiza, { passive: true }); addEventListener('resize', atualiza); atualiza();
 
 const form = document.getElementById('form'), conf = document.getElementById('confirma');
 const nomes = { video: 'videochamada', presencial: 'conversa presencial', whatsapp: 'conversa pelo WhatsApp' };
