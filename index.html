@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advogado em BH e Contagem | Rodrigues Evangelista Advogados</title>
+<meta name="claude:search" content="Primeira versão do site de um escritório de advocacia de Belo Horizonte, em marinho e branco. Abre com um vídeo aéreo da cidade, mostra as áreas de atuação em fotos verticais em preto e branco e termina num agendamento de conversa por vídeo, presencial ou WhatsApp. Site institucional de advocacia, estilo de grande escritório.">
+<meta name="description" content="Escritório de advocacia em Belo Horizonte e Contagem. Converse com o advogado por videochamada, presencial ou WhatsApp. Agende sua conversa.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,300..500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: grande escritório, sério e moderno; frases curtas, nada de juridiquês.
+   IDEA: o site da Nelson Wilians em marinho: escuro em cima e embaixo, branco no meio.
+   PICTURE: BH vista do alto, em vídeo na abertura e em fotos P&B nas áreas.
+   COLOUR and TYPE: marinho #242D4E e tons, branco, preto; Archivo variável (largura e peso).
+   LAYOUT: hero de tela cheia, seções com rótulo do monograma, faixas cheias, rodapé escuro. */
+:root{color-scheme:light;--m950:#121830;--m900:#1B2240;--m:#242D4E;--m700:#36406A;--nevoa:#E9EBF0;--linha:#D3D7E0;--linha-e:rgba(255,255,255,.22);--grafite:#3E4352;--texto:#2A2E3A;--suave:#646A7A;--claro-suave:#B6BCCD;--foco:#7FA2FF;--erro:#B3261E;
+--saida:cubic-bezier(.23,1,.32,1);--troca:cubic-bezier(.65,.05,.36,1);--wrap:1296px;--gut:72px}
+:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--texto);font:400 17px/1.65 "Archivo","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--m);outline-offset:3px}
+.escuro :focus-visible,.cab :focus-visible,.menu :focus-visible{outline-color:var(--foco)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.escuro{background:var(--m950);color:#fff}.escuro2{background:var(--m900);color:#fff}.nevoa{background:var(--nevoa)}
+.secao{padding:clamp(72px,9vw,128px) 0}
+.pular{position:absolute;left:-999px;top:8px;background:#fff;color:var(--m950);padding:10px 16px;z-index:99}.pular:focus{left:8px}
+
+/* tipografia */
+.rotulo{display:inline-flex;align-items:center;gap:14px;margin:0;font-size:13px;line-height:18px;font-weight:500;font-stretch:118%;letter-spacing:.18em;text-transform:uppercase;color:var(--grafite)}
+.rotulo .selo{width:46px;height:30px;border:1.5px solid currentColor;display:grid;place-items:center;flex:none}
+.rotulo .selo img{width:32px}
+.escuro .rotulo,.escuro2 .rotulo{color:#fff}
+.t1{font-size:clamp(32px,4.2vw,56px);line-height:1.06;font-weight:300;letter-spacing:-.025em;color:var(--grafite);margin:28px 0 0;text-wrap:balance}
+.t1 b{font-weight:700;color:var(--m)}
+.escuro .t1,.escuro2 .t1{color:var(--claro-suave)}.escuro .t1 b,.escuro2 .t1 b{color:#fff}
+.t3{font-size:21px;line-height:26px;font-weight:600;letter-spacing:-.01em;margin:0}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;font-weight:300;max-width:62ch;margin:20px 0 0}
+.escuro .lead,.escuro2 .lead{color:#DDE1EA}
+.leg{font-size:14px;line-height:22px}
+.num{font-variant-numeric:tabular-nums}
+
+/* botões */
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:14px 30px;border:1.5px solid transparent;font:600 14px/18px "Archivo",Arial,sans-serif;font-stretch:112%;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;white-space:nowrap;transition:color .45s var(--saida),border-color .25s}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:scaleX(0);transform-origin:right;transition:transform .55s var(--saida)}
+.btn:hover::before{transform:scaleX(1);transform-origin:left}
+.btn svg{width:18px;height:18px;transition:transform .45s var(--saida)}.btn:hover svg{transform:translateX(5px)}
+.btn.marinho{background:var(--m);color:#fff}.btn.marinho::before{background:var(--m950)}
+.btn.branco{background:#fff;color:var(--m950)}.btn.branco::before{background:var(--m)}.btn.branco:hover{color:#fff}
+.btn.contorno{background:transparent;color:var(--m);border-color:var(--m)}.btn.contorno::before{background:var(--m)}.btn.contorno:hover{color:#fff}
+.escuro .btn.contorno,.escuro2 .btn.contorno,.hero .btn.contorno{color:#fff;border-color:rgba(255,255,255,.7)}
+.escuro .btn.contorno::before,.escuro2 .btn.contorno::before,.hero .btn.contorno::before{background:#fff}
+.escuro .btn.contorno:hover,.escuro2 .btn.contorno:hover,.hero .btn.contorno:hover{color:var(--m950)}
+.seta{width:52px;height:52px;display:inline-grid;place-items:center;background:var(--m);color:#fff;border:0;cursor:pointer;transition:background-color .25s}
+.seta:hover{background:var(--m700)}.seta svg{width:24px;height:24px}
+.seta:disabled{opacity:.35;cursor:default}
+
+/* cabeçalho */
+.cab{position:fixed;inset:0 0 auto;z-index:40;height:104px;transition:height .45s var(--saida),background-color .45s}
+.cab .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.cab .logo img{height:44px;width:auto;transition:height .45s var(--saida)}
+.cab.solido{background:var(--m950);height:76px}.cab.solido .logo img{height:36px}
+.cab .acoes{display:flex;align-items:center;gap:28px}
+.cab .tel{font-size:14px;font-weight:500;color:#fff;letter-spacing:.04em}
+.cab .btn{min-height:44px;padding:10px 20px;font-size:12px}
+.hamb{width:48px;height:48px;display:grid;place-content:center;gap:7px;background:none;border:0;cursor:pointer;padding:0}
+.hamb span{display:block;width:30px;height:1.5px;background:#fff;transition:transform .45s var(--troca),opacity .3s}
+.hamb[aria-expanded=true] span:nth-child(1){transform:translateY(8.5px) rotate(45deg)}
+.hamb[aria-expanded=true] span:nth-child(2){opacity:0}
+.hamb[aria-expanded=true] span:nth-child(3){transform:translateY(-8.5px) rotate(-45deg)}
+
+/* menu aberto */
+.menu{position:fixed;inset:0;z-index:35;background:var(--m950);color:#fff;padding-top:120px;overflow:auto;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .9s var(--troca),visibility 0s .9s}
+.menu.aberto{clip-path:inset(0);visibility:visible;transition:clip-path .9s var(--troca)}
+.menu .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px;padding-bottom:40px;border-bottom:1px solid var(--linha-e)}
+.menu .item{display:block;font-size:clamp(28px,2.8vw,40px);line-height:1.18;font-weight:300;letter-spacing:-.02em;margin-bottom:18px;text-wrap:balance;transition:font-weight .45s var(--saida),transform .45s var(--saida)}
+.menu .item:hover{font-weight:600;transform:translateX(8px)}
+.menu .sub{list-style:none;margin:0 0 18px;padding:0}.menu .sub a{display:block;padding:6px 0;font-size:15px;color:#DDE1EA}.menu .sub a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.menu .item,.menu .sub{opacity:0;transform:translateY(24px)}
+.menu.aberto .item,.menu.aberto .sub{opacity:1;transform:none;transition:opacity .7s var(--saida),transform .7s var(--saida),font-weight .45s var(--saida);transition-delay:calc(.3s + var(--i,0)*60ms)}
+.menu .base{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:24px 0 40px;font-size:14px}
+.redes{display:flex;align-items:center;gap:18px}.redes svg{width:20px;height:20px}
+
+/* hero com vídeo */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--m950)}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:var(--m950);opacity:.58}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:112px;padding-bottom:110px}
+.hero .selo-g{width:72px;margin-bottom:28px}
+.manifesto{margin:0;font-size:clamp(44px,5vw,78px);line-height:.98;font-weight:700;font-stretch:82%;letter-spacing:-.03em;max-width:none}
+.manifesto .l{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.manifesto .l>span{display:block}
+.manifesto .apoio{font-weight:300}
+.hero .lead{color:#E4E7EE;max-width:46ch;margin-top:28px}
+.hero .botoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.hero .base{position:absolute;left:0;right:0;bottom:36px;z-index:2}
+.hero .base .wrap{padding-top:0;padding-bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.hero .lugar{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.hero .lugar .trilho{width:120px;height:1px;background:var(--linha-e);overflow:hidden}.hero .lugar .trilho i{display:block;height:100%;background:#fff;transform-origin:left;transform:scaleX(0)}
+.hero .rolar{position:absolute;left:50%;bottom:0;z-index:2;width:1px;height:72px;background:var(--linha-e);overflow:hidden}
+.hero .rolar::after{content:"";position:absolute;inset:0;background:#fff;animation:desce 2.2s var(--troca) infinite}
+@keyframes desce{from{transform:translateY(-100%)}to{transform:translateY(100%)}}
+.abertura{position:fixed;inset:0;z-index:60;background:var(--m950);display:grid;place-items:center;pointer-events:none}
+.abertura img{width:168px;clip-path:inset(0 100% 0 0)}
+.js .abertura.roda img{animation:desenha 1.1s var(--troca) .15s forwards}
+.js .abertura.roda{animation:sobe 1.1s var(--troca) 1.45s forwards}
+@keyframes desenha{to{clip-path:inset(0)}}@keyframes sobe{to{clip-path:inset(0 0 100% 0);visibility:hidden}}
+.abertura.pula{display:none}
+.js .manifesto .l>span{transform:translateY(105%)}
+.js .hero.entra .manifesto .l>span{transform:none;transition:transform 1s var(--saida);transition-delay:calc(var(--i)*90ms)}
+.js .hero .surge{opacity:0;transform:translateY(24px)}
+.js .hero.entra .surge{opacity:1;transform:none;transition:opacity .8s var(--saida),transform .8s var(--saida);transition-delay:calc(var(--i)*90ms)}
+
+/* entradas ao rolar */
+.js .revela{opacity:0;transform:translateY(32px);transition:opacity .9s var(--saida),transform .9s var(--saida);transition-delay:calc(var(--i,0)*80ms)}
+.js .revela.ok{opacity:1;transform:none}
+.js .rotulo.revela{opacity:1;transform:none;letter-spacing:.5em;color:transparent}
+.js .rotulo.revela .selo{clip-path:inset(0 100% 0 0)}
+.js .rotulo.revela.ok{letter-spacing:.18em;color:var(--grafite);transition:letter-spacing 1.1s var(--saida),color .8s}
+.js .escuro .rotulo.revela.ok,.js .escuro2 .rotulo.revela.ok{color:#fff}
+.js .rotulo.revela.ok .selo{clip-path:inset(0);transition:clip-path .9s var(--troca)}
+.js .cortina{clip-path:inset(100% 0 0 0)}.js .cortina img{transform:scale(1.18)}
+.js .cortina.ok{clip-path:inset(0);transition:clip-path 1.2s var(--troca);transition-delay:calc(var(--i,0)*120ms)}
+.js .cortina.ok img{transform:none;transition:transform 1.8s var(--saida),filter .7s var(--saida);transition-delay:calc(var(--i,0)*120ms)}
+
+/* o que está em jogo */
+.jogo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:64px;border-top:1px solid var(--linha)}
+.jogo article{padding:36px 36px 8px 0;border-right:1px solid var(--linha);margin-right:36px}
+.jogo article:last-child{border-right:0;margin-right:0}
+.jogo .n{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--suave)}
+.jogo .t3{margin-top:18px;color:var(--m)}
+.jogo p{margin:12px 0 0;color:var(--grafite)}
+
+/* áreas */
+.areas-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.trilha{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:56px;padding-bottom:4px}
+.trilha::-webkit-scrollbar{display:none}
+.area{flex:0 0 calc((100% - 72px)/4);scroll-snap-align:start;display:block}
+.area .foto{position:relative;aspect-ratio:300/486;overflow:hidden;background:var(--nevoa)}
+.area .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .7s var(--saida),transform 1.1s var(--saida)}
+.area:hover .foto img,.area:focus-visible .foto img{transform:scale(1.07)}
+.area .ver{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;background:var(--m950);color:#fff;font-size:12px;font-weight:600;font-stretch:112%;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center;transform:translateY(101%);transition:transform .55s var(--saida)}
+.area:hover .ver,.area:focus-visible .ver{transform:none}
+.area .t3{margin-top:22px;color:var(--m)}
+.area p{margin:8px 0 0;font-size:15px;line-height:1.55;color:var(--grafite)}
+.area .linha{height:1px;background:var(--m);width:0;margin-top:14px;transition:width .6s var(--saida)}
+.area:hover .linha{width:100%}
+.carro-base{display:flex;align-items:center;gap:24px;margin-top:40px}
+.carro-base .barra{flex:1;height:1px;background:var(--linha);position:relative}
+.carro-base .barra i{position:absolute;left:0;top:-1px;height:3px;background:var(--m);transition:left .75s var(--saida),width .75s var(--saida)}
+.carro-base .setas{display:flex;gap:8px}
+.carro-base .cont{font-size:13px;font-weight:500;letter-spacing:.08em;white-space:nowrap}
+
+/* letreiro */
+.letreiro{overflow:hidden;padding:30px 0;border-block:1px solid var(--linha-e);background:var(--m950)}
+.letreiro .fita{display:flex;width:max-content;animation:corre 42s linear infinite}
+.letreiro:hover .fita{animation-play-state:paused}
+.letreiro span{font-size:clamp(56px,7vw,104px);line-height:1;font-weight:800;font-stretch:75%;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap;padding-right:.5em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.55)}
+.letreiro span:nth-child(even){color:#fff;-webkit-text-stroke:0}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* escritório */
+.guia{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,6vw,96px);align-items:center}
+.guia .foto{aspect-ratio:4/5;overflow:hidden;position:relative}
+.guia .foto img{width:100%;height:100%;object-fit:cover}
+.guia .foto::after{content:"";position:absolute;inset:0;background:var(--m950);opacity:.25}
+.pontos{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--linha-e)}
+.pontos li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--linha-e)}
+.pontos .n{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--claro-suave);padding-top:3px}
+.pontos b{display:block;font-size:18px;font-weight:600;color:#fff}
+.pontos span{display:block;margin-top:4px;color:#DDE1EA;font-size:15px}
+
+/* plano */
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:64px;counter-reset:p}
+.passo{position:relative;padding-top:28px;border-top:3px solid var(--m)}
+.passo .n{font-size:64px;line-height:1;font-weight:200;font-stretch:75%;color:var(--m);letter-spacing:-.03em}
+.passo .t3{margin-top:22px;color:var(--m)}
+.passo p{margin:10px 0 0;color:var(--grafite)}
+
+/* agendamento */
+.agenda form{margin-top:48px}
+.modos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--linha-e)}
+.modo{position:relative;display:block;padding:32px;cursor:pointer;border-right:1px solid var(--linha-e);transition:background-color .35s var(--saida),color .35s}
+.modo:last-child{border-right:0}
+.modo input{position:absolute;opacity:0;pointer-events:none}
+.modo svg.ic{width:28px;height:28px}
+.modo .marca{position:absolute;top:28px;right:28px;width:20px;height:20px;border:1.5px solid currentColor;display:grid;place-items:center}
+.modo .marca::after{content:"";width:10px;height:10px;background:currentColor;transform:scale(0);transition:transform .3s var(--saida)}
+.modo b{display:block;margin-top:24px;font-size:21px;font-weight:600}
+.modo span.d{display:block;margin-top:8px;font-size:15px;line-height:1.55;color:#C9CEDA}
+.modo:hover{background:rgba(255,255,255,.05)}
+.modo:has(input:checked){background:#fff;color:var(--m950)}
+.modo:has(input:checked) span.d{color:var(--grafite)}
+.modo:has(input:checked) .marca::after{transform:scale(1)}
+.modo:has(input:focus-visible){outline:2px solid var(--foco);outline-offset:-4px}
+.campos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px}
+.campo label{display:block;font-size:13px;font-weight:600;font-stretch:112%;letter-spacing:.1em;text-transform:uppercase}
+.campo input,.campo select{width:100%;background:transparent;border:0;border-bottom:1px solid #8A90A3;border-radius:0;padding:12px 0;font:400 17px/24px "Archivo",Arial,sans-serif;color:#fff;appearance:none}
+.campo select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='white' stroke-width='1.6'%3E%3Cpath d='M3 6l5 5 5-5'/%3E%3C/svg%3E") right 4px center no-repeat}
+.campo select option{color:var(--texto)}
+.campo input::placeholder{color:#9AA0B3}
+.campo input:focus,.campo select:focus{outline:none;border-bottom:2px solid #fff}
+.campo .erro{display:none;margin-top:8px;font-size:13px;color:#FFB4AB}
+.campo.invalido input{border-bottom-color:#FFB4AB}.campo.invalido .erro{display:block}
+.envio{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:40px}
+.envio .leg{color:#C9CEDA;max-width:52ch}
+.confirma{display:none;margin-top:32px;padding:24px 28px;border:1px solid var(--linha-e);font-size:16px}
+.confirma.ver{display:block}
+
+/* texto longo */
+.explica{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(40px,6vw,96px)}
+.explica p{margin:0 0 18px;font-size:18px;line-height:1.75;color:var(--texto)}
+
+/* faixa final */
+.faixa{padding:56px 0}
+.faixa .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.faixa .t1{margin:0}
+
+/* rodapé */
+.rodape{padding:80px 0 48px}
+.rodape .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px}
+.rodape h3{margin:0 0 18px;font-size:13px;font-weight:600;font-stretch:118%;letter-spacing:.16em;text-transform:uppercase}
+.rodape ul{list-style:none;margin:0;padding:0}.rodape li{margin-bottom:10px;font-size:15px;color:#C9CEDA}
+.rodape a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.rodape .legal{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:56px;padding-top:28px;border-top:1px solid var(--linha-e);font-size:13px;color:var(--claro-suave)}
+.rodape .marca{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:56px;text-align:center}
+.rodape .marca img{width:240px}
+.rodape .marca p{margin:0;font-size:14px;color:var(--claro-suave)}
+.rodape .credito{margin-top:28px;text-align:center;font-size:12px;color:#8A90A3}
+.previa{font-size:12px;color:var(--suave);margin-top:16px}
+
+@media (max-width:1000px){.area{flex-basis:calc((100% - 24px)/2)}.cab .tel{display:none}}
+@media (max-width:720px){
+ :root{--gut:20px}
+ .cab{height:76px}.cab .logo img{height:34px}.cab .btn{display:none}
+ .menu{padding-top:96px}.menu .cols{grid-template-columns:1fr;gap:0}.menu .item{font-size:30px;margin-bottom:14px}
+ .hero .wrap{padding-top:110px;padding-bottom:120px}.hero .selo-g{width:64px;margin-bottom:24px}
+ .manifesto{font-size:clamp(42px,12vw,54px);line-height:.98}
+ .hero .botoes .btn{width:100%}.hero .lugar,.hero .rolar{display:none}
+ .jogo,.passos,.campos,.rodape .cols{grid-template-columns:1fr}
+ .jogo article{border-right:0;margin-right:0;padding:28px 0;border-bottom:1px solid var(--linha)}
+ .area{flex-basis:78%}
+ .carro-base{flex-wrap:wrap;gap:16px}.carro-base .barra{flex-basis:calc(100% - 200px)}
+ .guia,.explica{grid-template-columns:1fr}
+ .modos{grid-template-columns:1fr}.modo{border-right:0;border-bottom:1px solid var(--linha-e)}.modo:last-child{border-bottom:0}
+ .btn{white-space:normal}.envio .btn,.faixa .btn{width:100%}
+ .passos{gap:40px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition-duration:0s!important;scroll-behavior:auto!important}
+ .abertura{display:none}.js .revela,.js .cortina,.js .hero .surge,.js .manifesto .l>span{opacity:1;transform:none;clip-path:none}
+ .js .rotulo.revela{letter-spacing:.18em;color:var(--grafite)}.js .rotulo.revela .selo{clip-path:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1-1.6-2-1-1 1c-1-.5-2.3-1.8-2.8-2.8l1-1-1-2z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-dir" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-esq" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12"/><path d="M15.5 10.5l6-3.5v10l-6-3.5"/></symbol>
+<symbol id="i-local" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+</defs></svg>
+
+<div class="abertura" id="abertura" aria-hidden="true"><img src="img/re-monograma-branco.png" alt=""></div>
+
+<header class="cab" id="cab">
+ <div class="wrap">
+  <a class="logo" href="#topo" aria-label="Rodrigues Evangelista Advogados, início"><img src="img/logo-horizontal-branca.png" alt="Rodrigues Evangelista Advogados"></a>
+  <div class="acoes">
+   <span class="tel num">(31) 99776-1739</span>
+   <a class="btn branco" href="#agendar">Agendar conversa</a>
+   <button class="hamb" id="hamb" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Principal">
+ <div class="wrap">
+  <div class="cols">
+   <div><a class="item" href="#escritorio" style="--i:1">O escritório</a><ul class="sub" style="--i:2"><li><a href="#escritorio">Quem somos</a></li><li><a href="#como">Como trabalhamos</a></li><li><a href="#contato">Onde estamos</a></li></ul></div>
+   <div><a class="item" href="#areas" style="--i:3">Áreas de atuação</a><a class="item" href="#como" style="--i:4">Como funciona</a></div>
+   <div><a class="item" href="#agendar" style="--i:5">Agende uma conversa</a><a class="item" href="#sobre" style="--i:6">Advocacia em BH</a></div>
+   <div><a class="item" href="#contato" style="--i:7">Contato</a></div>
+  </div>
+  <div class="base"><div class="redes"><span>Siga-nos</span><a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a><a href="https://wa.me/5531997761739" aria-label="WhatsApp"><svg><use href="#i-zap"/></svg></a></div><span class="num">(31) 99776-1739</span></div>
+ </div>
+</nav>
+
+<main id="conteudo">
+<section class="hero" id="topo" aria-label="Abertura">
+ <img class="poster" src="img/bh-poster.jpg" alt="">
+ <video id="video" autoplay muted loop playsinline preload="auto" poster="img/bh-poster.jpg" aria-hidden="true"><source src="video/bh-hero.mp4" type="video/mp4"></video>
+ <div class="wrap">
+  <img class="selo-g surge" style="--i:0" src="img/re-monograma-branco.png" alt="">
+  <h1 class="manifesto"><span class="l"><span style="--i:1">Seu advogado em BH,</span></span><span class="l"><span style="--i:2">a <b>uma conversa</b> de distância.</span></span><span class="l apoio"><span style="--i:3">Você escolhe como.</span></span></h1>
+  <p class="lead surge" style="--i:4">Empresas e pessoas de Belo Horizonte e Contagem conversam direto com o advogado. Videochamada, presencial ou WhatsApp.</p>
+  <div class="botoes surge" style="--i:5"><a class="btn branco" href="#agendar">Agendar conversa <svg><use href="#i-dir"/></svg></a><a class="btn contorno" href="#areas">Ver áreas de atuação</a></div>
+ </div>
+ <div class="base"><div class="wrap"><div class="redes"><span>Siga-nos</span><a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a></div><div class="lugar" aria-hidden="true"><span>Belo Horizonte · MG</span><span class="trilho"><i id="trilhoVideo"></i></span></div></div></div>
+ <div class="rolar" aria-hidden="true"></div>
+</section>
+
+<section class="secao" aria-labelledby="t-jogo">
+ <div class="wrap">
+  <p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Em jogo</p>
+  <h2 class="t1 revela" id="t-jogo">O que você <b>arrisca</b> quando não tem para quem ligar</h2>
+  <div class="jogo"><article class="revela" style="--i:0"><span class="n num">01</span><h3 class="t3">Cláusula ignorada vira conflito</h3><p>O que ninguém leu no contrato aparece na hora da briga, com a sua assinatura embaixo.</p></article><article class="revela" style="--i:1"><span class="n num">02</span><h3 class="t3">Prazo corre sem avisar</h3><p>Uma notificação, uma carta do fisco ou uma intimação chega com data para responder, e a data não espera você entender.</p></article><article class="revela" style="--i:2"><span class="n num">03</span><h3 class="t3">Chamar tarde custa mais</h3><p>Quem procura o advogado só depois do problema paga para consertar o que uma conversa antes teria evitado.</p></article></div>
+ </div>
+</section>
+
+<section class="secao nevoa" id="areas" aria-labelledby="t-areas">
+ <div class="wrap">
+  <div class="areas-topo"><div><p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Áreas de atuação</p><h2 class="t1 revela" id="t-areas">Atuamos em <b>cinco áreas</b>, para cada caso cair em quem conhece o assunto</h2><p class="lead revela">Veja a que mais se parece com a sua situação.</p><p class="previa">Áreas provisórias nesta prévia, a confirmar com o escritório.</p></div></div>
+  <div class="trilha" id="trilha" tabindex="0" aria-label="Áreas de atuação"><a class="area" href="#agendar"><div class="foto cortina" style="--i:0"><img src="img/bh-1.jpg" alt="Prédios do Centro de Belo Horizonte vistos do alto" loading="lazy"><span class="ver">Falar sobre a empresa <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Direito Empresarial</h3><p>Quando um sócio entra ou sai, ou a empresa vai abrir, as regras ficam escritas antes de virarem discussão.</p><div class="linha"></div></a><a class="area" href="#agendar"><div class="foto cortina" style="--i:1"><img src="img/bh-3.jpg" alt="Prédios residenciais de Belo Horizonte vistos do alto" loading="lazy"><span class="ver">Falar sobre contratos <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Contratos</h3><p>Antes de assinar com fornecedor, cliente ou locador, um advogado lê cada cláusula e diz o que você está aceitando.</p><div class="linha"></div></a><a class="area" href="#agendar"><div class="foto cortina" style="--i:2"><img src="img/bh-5.jpg" alt="Belo Horizonte ao entardecer, com a Serra do Curral ao fundo" loading="lazy"><span class="ver">Falar sobre trabalho <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Trabalhista</h3><p>Para a empresa que vai contratar ou desligar alguém, e para o trabalhador que não recebeu o que lhe é devido.</p><div class="linha"></div></a><a class="area" href="#agendar"><div class="foto cortina" style="--i:3"><img src="img/bh-2.jpg" alt="Praça da Liberdade iluminada à noite, vista do alto" loading="lazy"><span class="ver">Falar sobre impostos <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Tributário</h3><p>Imposto que parece alto demais, carta do fisco na caixa de correio, dúvida sobre o que a empresa realmente deve pagar.</p><div class="linha"></div></a><a class="area" href="#agendar"><div class="foto cortina" style="--i:4"><img src="img/bh-6.jpg" alt="Bairro residencial de Belo Horizonte visto do alto" loading="lazy"><span class="ver">Falar sobre família <svg width="16" height="16"><use href="#i-dir"/></svg></span></div><h3 class="t3">Família e Sucessões</h3><p>Divórcio, pensão, guarda dos filhos, inventário depois de uma perda e testamento para evitar briga depois.</p><div class="linha"></div></a></div>
+  <div class="carro-base"><span class="cont num" id="cont">01 / 05</span><span class="barra"><i id="barra"></i></span><span class="setas"><button class="seta" id="ant" aria-label="Área anterior"><svg><use href="#i-esq"/></svg></button><button class="seta" id="prox" aria-label="Próxima área"><svg><use href="#i-dir"/></svg></button></span></div>
+ </div>
+</section>
+
+<div class="letreiro" aria-hidden="true"><div class="fita"><span>Rodrigues Evangelista</span><span>Advogados</span><span>Belo Horizonte</span><span>Contagem</span><span>Rodrigues Evangelista</span><span>Advogados</span><span>Belo Horizonte</span><span>Contagem</span></div></div>
+
+<section class="secao escuro" id="escritorio" aria-labelledby="t-guia">
+ <div class="wrap guia">
+  <div class="foto cortina"><img src="img/bh-4.jpg" alt="Avenida Afonso Pena e o Parque Municipal vistos do alto, no Centro de Belo Horizonte"></div>
+  <div>
+   <p class="rotulo revela"><span class="selo"><img src="img/re-monograma-branco.png" alt=""></span>O escritório</p>
+   <h2 class="t1 revela" id="t-guia">Quem <b>atende você</b> é o advogado</h2>
+   <p class="lead revela">Procurar um advogado costuma vir com pressa, dúvida ou receio. Por isso a primeira conversa serve para você contar o caso e ouvir, em palavras comuns, o que dá para fazer. O Rodrigues Evangelista Advogados atende empresas e pessoas em Belo Horizonte e Contagem, e quem conversa com você é o advogado do seu caso.</p>
+   <ul class="pontos"><li class="revela" style="--i:0"><span class="n num">01</span><div><b>OAB/MG 221.066</b><span>Álvaro Rodrigues Evangelista, sócio fundador.</span></div></li><li class="revela" style="--i:1"><span class="n num">02</span><div><b>Atendimento direto</b><span>Você fala com o advogado, sem passar por intermediários.</span></div></li><li class="revela" style="--i:2"><span class="n num">03</span><div><b>Três formatos de conversa</b><span>Videochamada, presencial ou WhatsApp, em Belo Horizonte e Contagem.</span></div></li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="secao" id="como" aria-labelledby="t-plano">
+ <div class="wrap">
+  <p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Como funciona</p>
+  <h2 class="t1 revela" id="t-plano">Três passos até <b>falar com o advogado</b></h2>
+  <div class="passos"><div class="passo revela" style="--i:0"><span class="n num">1</span><h3 class="t3">Escolha como conversar</h3><p>Videochamada, presencial ou WhatsApp. Você marca o formato e o horário que cabem na sua semana.</p></div><div class="passo revela" style="--i:1"><span class="n num">2</span><h3 class="t3">Conte o seu caso</h3><p>O advogado ouve a situação, pergunta o que precisar e explica com clareza o que dá para fazer.</p></div><div class="passo revela" style="--i:2"><span class="n num">3</span><h3 class="t3">Decida com informação</h3><p>Você sai da conversa sabendo os caminhos possíveis e só segue adiante se quiser.</p></div></div>
+ </div>
+</section>
+
+<section class="secao escuro2 agenda" id="agendar" aria-labelledby="t-agenda">
+ <div class="wrap">
+  <p class="rotulo revela"><span class="selo"><img src="img/re-monograma-branco.png" alt=""></span>Agende uma conversa</p>
+  <h2 class="t1 revela" id="t-agenda">Escolha como quer <b>conversar</b></h2>
+  <form id="form" novalidate>
+   <fieldset style="border:0;margin:0;padding:0"><legend class="leg" style="padding:0;margin-bottom:14px;color:#C9CEDA">Formato da conversa</legend>
+   <div class="modos">
+    <label class="modo"><input type="radio" name="formato" value="video" checked><span class="marca"></span><svg class="ic"><use href="#i-video"/></svg><b>Videochamada</b><span class="d">De onde você estiver, no horário combinado. Basta um celular ou computador com internet.</span></label>
+    <label class="modo"><input type="radio" name="formato" value="presencial"><span class="marca"></span><svg class="ic"><use href="#i-local"/></svg><b>Presencial</b><span class="d">No escritório, em Contagem, para quem prefere olhar nos olhos e levar os documentos na mão.</span></label>
+    <label class="modo"><input type="radio" name="formato" value="whatsapp"><span class="marca"></span><svg class="ic"><use href="#i-zap"/></svg><b>WhatsApp</b><span class="d">Combine o horário por mensagem, ou comece contando o caso por escrito.</span></label>
+   </div></fieldset>
+   <div class="campos">
+    <div class="campo" id="c-nome"><label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" placeholder="Nome e sobrenome"><span class="erro">Escreva seu nome para o advogado saber com quem vai falar.</span></div>
+    <div class="campo" id="c-zap"><label for="zap">WhatsApp</label><input id="zap" name="zap" inputmode="tel" autocomplete="tel" placeholder="(31) 9 0000-0000"><span class="erro">Faltam números. Use o DDD e os 9 dígitos.</span></div>
+    <div class="campo"><label for="periodo">Melhor período</label><select id="periodo" name="periodo"><option>Manhã</option><option>Tarde</option><option>Fim do dia</option></select></div>
+   </div>
+   <div class="envio"><p class="leg">Tudo o que você contar é coberto pelo sigilo da advocacia.</p><button class="btn branco" type="submit">Agendar conversa <svg><use href="#i-dir"/></svg></button></div>
+   <p class="confirma" id="confirma" role="status"></p>
+  </form>
+ </div>
+</section>
+
+<section class="secao" id="sobre" aria-labelledby="t-sobre">
+ <div class="wrap explica">
+  <div><p class="rotulo revela"><span class="selo"><img src="img/re-monograma-marinho.png" alt=""></span>Sobre o atendimento</p><h2 class="t1 revela" id="t-sobre">Advocacia em Belo Horizonte e Contagem, <b>com conversa direta</b></h2></div>
+  <div class="revela"><p>Rodrigues Evangelista Advogados é um escritório de advocacia em Belo Horizonte e Contagem, em Minas Gerais, que atende empresas e pessoas em cinco áreas: direito empresarial, contratos, trabalhista, tributário e família e sucessões. O fundador, Álvaro Rodrigues Evangelista, OAB/MG 221.066, atende diretamente.</p><p>Quem procura um advogado costuma estar com pressa, com receio ou com um papel na mão sem saber o que fazer, e a primeira conversa existe para isso: você conta o caso, o advogado explica o que está em jogo e quais caminhos existem. Para marcar, você escolhe o formato que cabe na sua rotina, seja videochamada, presencial na sede em Contagem ou WhatsApp.</p><p>Se você procura advogado em BH para abrir ou proteger uma empresa, revisar um contrato, resolver um problema trabalhista, entender um imposto ou organizar uma separação ou herança, o primeiro passo é agendar uma conversa.</p><p><a class="btn contorno" href="#agendar" style="margin-top:12px">Agendar conversa <svg><use href="#i-dir"/></svg></a></p></div>
+ </div>
+</section>
+
+<section class="faixa nevoa" aria-label="Chamada final">
+ <div class="wrap"><h2 class="t1">Marque a sua <b>conversa</b> com o advogado</h2><a class="btn marinho" href="#agendar">Agendar conversa <svg><use href="#i-dir"/></svg></a></div>
+</section>
+</main>
+
+<footer class="rodape escuro" id="contato">
+ <div class="wrap">
+  <div class="cols"><div><h3>Áreas</h3><ul><li><a href="#areas">Direito Empresarial</a></li><li><a href="#areas">Contratos</a></li><li><a href="#areas">Trabalhista</a></li><li><a href="#areas">Tributário</a></li><li><a href="#areas">Família e Sucessões</a></li></ul></div><div><h3>Escritório</h3><ul><li><a href="#escritorio">O escritório</a></li><li><a href="#como">Como funciona</a></li><li><a href="#agendar">Agendar conversa</a></li><li><a href="#sobre">Advocacia em BH</a></li></ul></div><div><h3>Contato</h3><ul><li><a class="num" href="https://wa.me/5531997761739">WhatsApp (31) 99776-1739</a></li><li>alvaroevangelista.adv@gmail.com</li></ul></div><div><h3>Endereço</h3><ul><li>Rua João Gomes Cardoso, 548<br>Eldorado, Contagem/MG<br>CEP 32315-030</li></ul></div></div>
+  <div class="marca"><img src="img/logo-vertical-branca.png" alt="Rodrigues Evangelista Advogados"><p>Advocacia para empresas e pessoas em Belo Horizonte e Contagem.</p></div>
+  <div class="legal"><span>© 2026 Rodrigues Evangelista Advogados · Álvaro Rodrigues Evangelista, OAB/MG 221.066 · Conteúdo informativo, sem promessa de resultado.</span><div class="redes"><a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a><a href="https://wa.me/5531997761739" aria-label="WhatsApp"><svg><use href="#i-zap"/></svg></a></div></div>
+  <p class="credito">Vídeo e fotos de Belo Horizonte: Malcoln Oliveira e outros autores, via Pexels (licença livre).</p>
+ </div>
+</footer>
+
+<script>
+{
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ab = document.getElementById('abertura'), hero = document.querySelector('.hero');
+let viu = false; try { viu = sessionStorage.getItem('re-abertura') === '1'; sessionStorage.setItem('re-abertura','1'); } catch(e) {}
+if (viu || reduz) { ab.classList.add('pula'); hero.classList.add('entra'); }
+else { ab.classList.add('roda'); setTimeout(() => hero.classList.add('entra'), 1900); setTimeout(() => ab.classList.add('pula'), 2700); }
+
+const video = document.getElementById('video'), trilho = document.getElementById('trilhoVideo');
+if (reduz) { video.removeAttribute('autoplay'); video.pause(); }
+else { const tenta = video.play(); if (tenta) tenta.catch(() => {}); }
+video.addEventListener('timeupdate', () => { if (video.duration) trilho.style.transform = 'scaleX(' + (video.currentTime / video.duration) + ')'; });
+
+const cab = document.getElementById('cab');
+const rolou = () => cab.classList.toggle('solido', scrollY > 60 || menu.classList.contains('aberto'));
+const hamb = document.getElementById('hamb'), menu = document.getElementById('menu');
+const fecha = () => { menu.classList.remove('aberto'); hamb.setAttribute('aria-expanded','false'); hamb.setAttribute('aria-label','Abrir menu'); document.body.style.overflow=''; rolou(); };
+hamb.addEventListener('click', () => { const abre = !menu.classList.contains('aberto'); if (!abre) return fecha(); menu.classList.add('aberto'); hamb.setAttribute('aria-expanded','true'); hamb.setAttribute('aria-label','Fechar menu'); document.body.style.overflow='hidden'; rolou(); });
+menu.addEventListener('click', e => { if (e.target.closest('a')) fecha(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('aberto')) { fecha(); hamb.focus(); } });
+addEventListener('scroll', rolou, { passive: true }); rolou();
+
+const obs = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('ok'); obs.unobserve(en.target); } }), { rootMargin: '0px 0px -10% 0px' });
+document.querySelectorAll('.revela,.cortina').forEach(el => obs.observe(el));
+
+const trilha = document.getElementById('trilha'), itens = [...trilha.children], cont = document.getElementById('cont'), barra = document.getElementById('barra'), ant = document.getElementById('ant'), prox = document.getElementById('prox');
+const pos = () => { const w = itens[0].getBoundingClientRect().width + 24; return Math.round(trilha.scrollLeft / w); };
+const visiveis = () => Math.max(1, Math.round(trilha.clientWidth / (itens[0].getBoundingClientRect().width + 24)));
+const atualiza = () => { const i = pos(), v = visiveis(), n = itens.length, fim = Math.max(1, n - v); cont.textContent = String(Math.min(i + 1, n)).padStart(2,'0') + ' / ' + String(n).padStart(2,'0'); barra.style.width = (v / n * 100) + '%'; barra.style.left = (Math.min(i, fim) / n * 100) + '%'; ant.disabled = trilha.scrollLeft < 4; prox.disabled = trilha.scrollLeft + trilha.clientWidth >= trilha.scrollWidth - 4; };
+const vai = d => { const i = Math.max(0, Math.min(itens.length - 1, pos() + d)); trilha.scrollTo({ left: itens[i].offsetLeft - itens[0].offsetLeft, behavior: reduz ? 'auto' : 'smooth' }); };
+ant.addEventListener('click', () => vai(-1)); prox.addEventListener('click', () => vai(1));
+trilha.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); vai(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); vai(-1); } });
+trilha.addEventListener('scroll', atualiza, { passive: true }); addEventListener('resize', atualiza); atualiza();
+
+const form = document.getElementById('form'), conf = document.getElementById('confirma');
+const nomes = { video: 'videochamada', presencial: 'conversa presencial', whatsapp: 'conversa pelo WhatsApp' };
+form.addEventListener('submit', e => {
+ e.preventDefault();
+ const nome = form.nome.value.trim(), zap = form.zap.value.replace(/\D/g,'');
+ document.getElementById('c-nome').classList.toggle('invalido', nome.length < 2);
+ document.getElementById('c-zap').classList.toggle('invalido', zap.length < 10);
+ if (nome.length < 2) return form.nome.focus();
+ if (zap.length < 10) return form.zap.focus();
+ conf.textContent = 'Prévia do site: o pedido de ' + nomes[form.formato.value] + ' no período da ' + form.periodo.value.toLowerCase() + ' ainda não é enviado. Na versão no ar, ele cai direto na agenda do escritório.';
+ conf.classList.add('ver');
+});
+}
+</script>
+</body>
+</html>
