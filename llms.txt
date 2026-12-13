@@ -1,0 +1,25 @@
+# Rodrigues Evangelista Advogados
+
+> Escritório de advocacia full service com sede na Savassi, em Belo Horizonte, que atende empresas e pessoas de todos os estados do Brasil. Sócio fundador: Álvaro Rodrigues Evangelista, OAB/MG 221.066.
+
+- Endereço: Rua Rio Grande do Norte, 1435, Savassi, Belo Horizonte/MG, CEP 30130-138
+- WhatsApp: (31) 99776-1739
+- E-mail: equipe@re-advogados.com
+- Atendimento: videochamada, WhatsApp ou presencial na sede, com agendamento
+- Instagram: https://www.instagram.com/rodriguesevangelista.advogados
+
+## Áreas de atuação
+
+- [Empresarial](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/direito-empresarial.html): Advogado empresarial em BH e no Brasil: abertura de empresa, contrato social, acordo entre sócios e reorganização societária, online ou na Savassi.
+- [Contratos](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/contratos.html): Advogado para elaborar, revisar e negociar contratos civis e empresariais, em Belo Horizonte e em todo o Brasil. Veja o que olhar antes de assinar.
+- [LGPD](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/lgpd.html): Adequação à LGPD, política de privacidade e resposta a incidentes com dados pessoais, para empresas de Belo Horizonte e de todo o Brasil. Veja os prazos.
+- [Civil](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/direito-civil.html): Advogado cível em Belo Horizonte e em todo o Brasil: cobranças, indenizações, responsabilidade civil e obrigações. Veja prazos e documentos para começar.
+- [Trabalhista](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/direito-trabalhista.html): Advogado trabalhista em Belo Horizonte para empregadores e empregados: orientação preventiva e ação na Justiça do Trabalho. Veja prazos e documentos.
+- [Imobiliário](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/direito-imobiliario.html): Advogado imobiliário em Belo Horizonte: compra e venda, aluguel, incorporação e regularização de imóveis. Veja o que conferir antes de assinar e de pagar.
+- [Família e Sucessões](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/familia-e-sucessoes.html): Advogado de família e sucessões em BH e no Brasil: divórcio, guarda, pensão, inventário, testamento e planejamento sucessório. Veja o que muda em cartório.
+- [Direito de Trânsito e do Transporte](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/transito-e-transporte.html): Recurso contra suspensão da CNH e multas, bagagem extraviada, voo atrasado e contratos de transporte. Atendimento em Belo Horizonte e em todo o Brasil.
+- [Consumidor](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/areas/direito-do-consumidor.html): Advogado do consumidor para defeito em produto, cobrança indevida, negativação e cancelamento de contrato, em Belo Horizonte e em todo o Brasil.
+
+## Artigos
+
+- [Voo atrasado ou cancelado: o que a companhia aérea deve oferecer](https://arthurpelegrinoi6.github.io/rodrigues-evangelista/artigos/voo-atrasado-ou-cancelado.html): A assistência que a companhia aérea deve a partir de 2 horas de espera e as opções do passageiro quando o atraso passa de 4 horas ou o voo é cancelado.

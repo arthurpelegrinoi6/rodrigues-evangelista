@@ -275,3 +275,8 @@ button{font:inherit;color:inherit}
 .artigo .corpo li::marker{color:var(--m)}.artigo .corpo b{font-weight:600;color:var(--m)}
 .artigo .corpo .aviso{margin-top:48px;padding-top:24px;border-top:1px solid var(--linha);font-size:15px;line-height:1.6;color:var(--suave)}
 @media (max-width:720px){.artigos .area:only-child{padding:28px 22px 24px}.todos .btn{width:100%}}
+.artigo .corpo h3{margin:32px 0 10px;font-size:19px;line-height:1.35;font-weight:600;color:var(--m);text-wrap:balance}
+.artigo .corpo ol{margin:0 0 20px;padding-left:24px}
+.artigo .corpo a:not(.btn){color:var(--m);text-decoration:underline;text-underline-offset:4px}
+.artigo .corpo .chama{margin:48px 0 0}
+.topo-pagina .area-nome a{color:inherit}.topo-pagina .area-nome a:hover{color:#fff}

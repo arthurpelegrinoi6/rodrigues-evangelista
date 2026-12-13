@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arthurpelegrinoi6.github.io/rodrigues-evangelista/sitemap.xml
